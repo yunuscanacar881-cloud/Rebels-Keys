@@ -1,0 +1,14 @@
+[
+  {
+    "key": "rebelsmehmetberk",
+    "active": true,
+    "start": "2026-12-01",
+    "end": "2027-11-11"
+  },
+  {
+    "key": "deneme123",
+    "active": false,
+    "start": "2026-12-01",
+    "end": "2026-12-31"
+  }
+]
