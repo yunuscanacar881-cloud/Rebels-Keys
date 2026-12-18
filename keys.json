@@ -16,6 +16,6 @@
   {
     "version": "2.0",
     "url": "https://github.com/yunuscanacar881-cloud/Rebels-Keys/releases/latest/download/Loader.exe",
-    "kill": true
+    "kill": false
   }
 ]
