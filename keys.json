@@ -20,9 +20,10 @@
     "start": "2026-12-01",
     "end": "2026-12-31"
   },
-  {
-    "version": "1.2",
+   {
+    "version": "1.3",
     "url": "https://github.com/yunuscanacar881-cloud/Rebels-Keys/releases/latest/download/Loader.exe",
-    "kill": false
+    "kill": false,
+    "duyuru": "Rebels Cheat tarafından yapılmıştır önemli duyuruları buradan görebilrisin!"
   }
 ]
