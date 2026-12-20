@@ -1,7 +1,7 @@
 [
   {
     "isim": "Berk Devrilmez",
-    "key": "berk123",
+    "key": "31berk31",
     "active": true,
     "start": "2026-12-01",
     "end": "2027-11-11"
@@ -9,7 +9,7 @@
    {
     "isim": "Mehmet Can Yılmaz",
     "key": "memo123",
-    "active": true,
+    "active": false,
     "start": "2026-12-01",
     "end": "2027-11-11"
   },
